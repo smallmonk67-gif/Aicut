@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/Aicut/App">
+    <file alias="qmldir">/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/qmldir</file>
+  </qresource>
+</RCC>
+

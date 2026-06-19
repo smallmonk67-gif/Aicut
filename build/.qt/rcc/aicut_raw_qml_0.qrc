@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/Aicut/App/">
+    <file alias="src/ui/qml/Main.qml">/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/Main.qml</file>
+    <file alias="src/ui/qml/TopNavBar.qml">/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/TopNavBar.qml</file>
+    <file alias="src/ui/qml/PreviewMonitor.qml">/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/PreviewMonitor.qml</file>
+    <file alias="src/ui/qml/TimelinePanel.qml">/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/TimelinePanel.qml</file>
+  </qresource>
+</RCC>
+

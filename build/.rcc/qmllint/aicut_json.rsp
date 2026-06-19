@@ -1,0 +1,17 @@
+--bare
+-I
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build
+-I
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build
+-I
+/usr/lib/qt6/qml
+--resource
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/.qt/rcc/qmake_Aicut_App.qrc
+--resource
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/.qt/rcc/aicut_raw_qml_0.qrc
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/Main.qml
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/TopNavBar.qml
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/PreviewMonitor.qml
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/src/ui/qml/TimelinePanel.qml
+--json
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/aicut_qmllint.json

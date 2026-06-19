@@ -1,0 +1,9 @@
+-rootPath
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut
+-cmake-output
+-output-file
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/.qt/qml_imports/aicut_build.cmake
+-importPath
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build
+-importPath
+/usr/lib/qt6/qml

@@ -1,0 +1,8 @@
+--resource
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/.qt/rcc/qmake_Aicut_App.qrc
+--resource
+/home/yitteng/.gemini/antigravity-ide/scratch/aicut/build/.qt/rcc/aicut_raw_qml_0.qrc
+/Aicut/App/src/ui/qml/Main.qml
+/Aicut/App/src/ui/qml/TopNavBar.qml
+/Aicut/App/src/ui/qml/PreviewMonitor.qml
+/Aicut/App/src/ui/qml/TimelinePanel.qml

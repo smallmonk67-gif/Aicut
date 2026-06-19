@@ -1,0 +1,12 @@
+module Aicut.App
+linktarget aicutplugin
+optional plugin aicutplugin
+classname Aicut_AppPlugin
+typeinfo aicut.qmltypes
+prefer :/Aicut/App/
+Main 1.0 src/ui/qml/Main.qml
+TopNavBar 1.0 src/ui/qml/TopNavBar.qml
+PreviewMonitor 1.0 src/ui/qml/PreviewMonitor.qml
+TimelinePanel 1.0 src/ui/qml/TimelinePanel.qml
+depends QtQuick
+
