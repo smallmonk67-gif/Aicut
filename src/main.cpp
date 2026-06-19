@@ -73,6 +73,5 @@ int main(int argc, char *argv[])
         return -1;
     
     qInfo() << "UI Shell loaded.";
-    // return app.exec(); // Commented out to prevent blocking in this test environment
-    return 0;
+    return app.exec();
 }
